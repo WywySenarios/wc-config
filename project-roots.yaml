@@ -1,2 +1,5 @@
 project_roots:
+  - /home/eric/src
+  - /home/eric/src/wc
+  - /home/eric/src/Wywy-Website-Control
   - /home/eric/src/wc/fuse-test-project
