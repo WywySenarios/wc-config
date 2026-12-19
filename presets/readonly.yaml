@@ -1,0 +1,6 @@
+# Read-only preset for planning and review agents.
+permissions:
+  - path: ""
+    read: true
+    write: false
+    execute: true

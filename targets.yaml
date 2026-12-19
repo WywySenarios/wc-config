@@ -1,0 +1,15 @@
+# Map each session target to a permission preset.
+# Unmapped targets are denied.
+targets:
+  scribe: base
+  reviewer: readonly
+  adversary: readonly
+  architect: readonly
+  code-reviewer: readonly
+  cycle: readonly
+  green: green
+  plan-adversary: readonly
+  red: red
+  refactor: base
+  strategist: readonly
+  test-editor: base

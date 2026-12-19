@@ -1,0 +1,13 @@
+permissions:
+  - path: "test*"
+    read: true
+    write: true
+    execute: true
+  - path: "*.test*"
+    read: true
+    write: true
+    execute: true
+  - path: ""
+    read: true
+    write: false
+    execute: true
